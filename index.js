@@ -24,7 +24,8 @@ app.use(applicationRoute);
 app.use(cookieParser());
 
 const corsOptions = {
-  origin: "http://localhost:5173",
+  //origin: "http://localhost:5173",
+  origin: "https://vercel-frontend-ten-sigma-47.vercel.app",
   credentials: true,
 };
 
